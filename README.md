@@ -16,9 +16,9 @@
 
 𓏵 001).  i am vietnamese
 
-𓏵 002).  currently i am in phighting and crob fandom. i roam freely around the ponytown map, but u can see me frequently arond the phighting or the crob/crk area!
+𓏵 002).  currently i am in phighting and crob fandom. i roam freely around the ponytown map, but u can see me frequently around the phighting or the crob/crk area!
 
-𓏵 003).  im an intp.
+𓏵 003).  im an intp. sp3w4
 
 𓏵 004).  if u want, u can interact (c+h) freely. just dont make things weird yk... 
 
