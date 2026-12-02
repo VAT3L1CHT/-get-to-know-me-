@@ -7,7 +7,7 @@
 
 ㅤㅤㅤㅤㅤㅤㅤ◜ ͡ ◝ ◜e◝ ◜ ͡ ◝ ㅤ
 
-໒꒱ —    　i am not usually active in the game, mainly stay afk so i wont reply to whispers quickly as they were sented. but ill try to answer all of em!  ㅤᡣ𐭩 　 
+໒꒱ —    　i am not usually active in this game, mainly stay afk so i wont reply to whispers quickly as they were sented. but ill try to answer all of em!  ㅤᡣ𐭩 　 
 
 
 ╭────────────────.၄✙၃..────╮  
