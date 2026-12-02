@@ -24,7 +24,7 @@
 
 𓏵 005).  basic dni.
 
- ⤷ my current fav rn r longan dragon cookie n subspace t.mine! id love to see more skins revolve around them....
+ ⤷ my current favs rn r longan dragon cookie, venomshank n subspace t.mine! id love to see more cosplay skins of em!
 
 ╰────..၄✙၃.────────────────╯
 <img width="1199" height="400" alt="image" src="https://github.com/user-attachments/assets/28eb2f48-5927-49fa-96c3-6ec559e73f7d" />
